@@ -1,0 +1,341 @@
+2026-02-28 17:17:59,932 - PIMA-Net - INFO - Setting up data loaders...
+2026-02-28 17:17:59,943 - PIMA-Net - INFO - Training samples: 70
+2026-02-28 17:17:59,943 - PIMA-Net - INFO - Validation samples: 15
+2026-02-28 17:17:59,943 - PIMA-Net - INFO - Test samples: 15
+2026-02-28 17:17:59,943 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 17:18:00,131 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 17:18:00,132 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 17:18:00,132 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 17:18:02,719 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 17:18:02,720 - PIMA-Net - INFO - Starting training...
+2026-02-28 17:20:19,774 - PIMA-Net - INFO - Setting up data loaders...
+2026-02-28 17:20:19,793 - PIMA-Net - INFO - Training samples: 70
+2026-02-28 17:20:19,794 - PIMA-Net - INFO - Validation samples: 15
+2026-02-28 17:20:19,794 - PIMA-Net - INFO - Test samples: 15
+2026-02-28 17:20:19,794 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 17:20:20,144 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 17:20:20,145 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 17:20:20,145 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 17:20:24,510 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 17:20:24,511 - PIMA-Net - INFO - Starting training...
+2026-02-28 17:21:16,850 - PIMA-Net - INFO - Setting up data loaders...
+2026-02-28 17:21:16,860 - PIMA-Net - INFO - Training samples: 70
+2026-02-28 17:21:16,860 - PIMA-Net - INFO - Validation samples: 15
+2026-02-28 17:21:16,860 - PIMA-Net - INFO - Test samples: 15
+2026-02-28 17:21:16,860 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 17:21:17,021 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 17:21:17,022 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 17:21:17,022 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 17:21:19,506 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 17:21:19,506 - PIMA-Net - INFO - Starting training...
+2026-02-28 18:15:21,227 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:02:27,562 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:02:42,490 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:02:42,490 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:02:42,490 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:02:42,490 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:02:42,812 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 19:02:42,813 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 19:02:42,813 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:02:46,849 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:38:44,091 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:39:00,842 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:39:00,843 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:39:00,843 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:39:00,843 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:39:01,001 - PIMA-Net - INFO - Model parameters: 2,911,955
+2026-02-28 19:39:01,002 - PIMA-Net - INFO - Trainable parameters: 2,911,955
+2026-02-28 19:39:01,002 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:39:05,170 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:39:48,825 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:39:57,840 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:39:57,840 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:39:57,840 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:39:57,840 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:39:57,877 - PIMA-Net - INFO - Model parameters: 2,911,955
+2026-02-28 19:39:57,877 - PIMA-Net - INFO - Trainable parameters: 2,911,955
+2026-02-28 19:39:57,877 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:39:57,877 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:45:53,031 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:46:12,934 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:46:12,934 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:46:12,935 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:46:12,935 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:46:12,997 - PIMA-Net - INFO - Model parameters: 2,911,955
+2026-02-28 19:46:12,997 - PIMA-Net - INFO - Trainable parameters: 2,911,955
+2026-02-28 19:46:12,997 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:46:15,291 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:46:15,615 - PIMA-Net - INFO - Train Epoch: 0 [0/5] Loss: 14.087801
+2026-02-28 19:47:09,061 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:47:22,738 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:47:22,738 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:47:22,738 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:47:22,738 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:47:22,786 - PIMA-Net - INFO - Model parameters: 2,911,955
+2026-02-28 19:47:22,786 - PIMA-Net - INFO - Trainable parameters: 2,911,955
+2026-02-28 19:47:22,787 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:47:24,635 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:47:24,926 - PIMA-Net - INFO - Train Epoch: 0 [0/5] Loss: 10.496999
+2026-02-28 19:59:34,668 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 19:59:54,774 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 19:59:54,775 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 19:59:54,775 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 19:59:54,775 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 19:59:54,944 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 19:59:54,945 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 19:59:54,945 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 19:59:56,809 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 19:59:56,810 - PIMA-Net - INFO - Starting training...
+2026-02-28 20:03:50,756 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 20:04:08,444 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 20:04:08,444 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 20:04:08,444 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 20:04:08,444 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 20:04:08,834 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 20:04:08,835 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 20:04:08,835 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 20:04:13,110 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 20:04:13,111 - PIMA-Net - INFO - Starting training...
+2026-02-28 20:09:53,639 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 20:10:13,035 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 20:10:13,035 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 20:10:13,035 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 20:10:13,036 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 20:10:13,400 - PIMA-Net - INFO - Model parameters: 18,650,195
+2026-02-28 20:10:13,401 - PIMA-Net - INFO - Trainable parameters: 18,650,195
+2026-02-28 20:10:13,401 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 20:10:17,767 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 20:10:17,768 - PIMA-Net - INFO - Starting training...
+2026-02-28 20:10:19,870 - PIMA-Net - INFO - Train Epoch: 0 [0/1] Loss: 4.241199
+2026-02-28 20:10:20,546 - PIMA-Net - INFO - Epoch 0: Train Loss: 4.241199, Val Loss: 29.871559, LR: 0.000976
+2026-02-28 20:10:20,932 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:22,503 - PIMA-Net - INFO - Train Epoch: 1 [0/1] Loss: 4.606846
+2026-02-28 20:10:23,214 - PIMA-Net - INFO - Epoch 1: Train Loss: 4.606846, Val Loss: 10.815169, LR: 0.000905
+2026-02-28 20:10:23,900 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:25,427 - PIMA-Net - INFO - Train Epoch: 2 [0/1] Loss: 4.631535
+2026-02-28 20:10:26,030 - PIMA-Net - INFO - Epoch 2: Train Loss: 4.631535, Val Loss: 22.837593, LR: 0.000794
+2026-02-28 20:10:27,435 - PIMA-Net - INFO - Train Epoch: 3 [0/1] Loss: 3.999582
+2026-02-28 20:10:27,994 - PIMA-Net - INFO - Epoch 3: Train Loss: 3.999582, Val Loss: 32.782032, LR: 0.000655
+2026-02-28 20:10:29,402 - PIMA-Net - INFO - Train Epoch: 4 [0/1] Loss: 3.239811
+2026-02-28 20:10:30,120 - PIMA-Net - INFO - Epoch 4: Train Loss: 3.239811, Val Loss: 29.901958, LR: 0.000501
+2026-02-28 20:10:31,496 - PIMA-Net - INFO - Train Epoch: 5 [0/1] Loss: 4.013693
+2026-02-28 20:10:32,267 - PIMA-Net - INFO - Epoch 5: Train Loss: 4.013693, Val Loss: 28.657412, LR: 0.000346
+2026-02-28 20:10:33,779 - PIMA-Net - INFO - Train Epoch: 6 [0/1] Loss: 3.230662
+2026-02-28 20:10:34,445 - PIMA-Net - INFO - Epoch 6: Train Loss: 3.230662, Val Loss: 23.740665, LR: 0.000207
+2026-02-28 20:10:36,779 - PIMA-Net - INFO - Train Epoch: 7 [0/1] Loss: 2.894948
+2026-02-28 20:10:37,454 - PIMA-Net - INFO - Epoch 7: Train Loss: 2.894948, Val Loss: 20.891621, LR: 0.000096
+2026-02-28 20:10:39,150 - PIMA-Net - INFO - Train Epoch: 8 [0/1] Loss: 3.046894
+2026-02-28 20:10:39,816 - PIMA-Net - INFO - Epoch 8: Train Loss: 3.046894, Val Loss: 18.862444, LR: 0.000025
+2026-02-28 20:10:41,716 - PIMA-Net - INFO - Train Epoch: 9 [0/1] Loss: 3.377492
+2026-02-28 20:10:42,415 - PIMA-Net - INFO - Epoch 9: Train Loss: 3.377492, Val Loss: 17.285892, LR: 0.001000
+2026-02-28 20:10:43,834 - PIMA-Net - INFO - Train Epoch: 10 [0/1] Loss: 3.098805
+2026-02-28 20:10:44,519 - PIMA-Net - INFO - Epoch 10: Train Loss: 3.098805, Val Loss: 9.718466, LR: 0.000994
+2026-02-28 20:10:44,956 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:46,693 - PIMA-Net - INFO - Train Epoch: 11 [0/1] Loss: 3.510693
+2026-02-28 20:10:47,403 - PIMA-Net - INFO - Epoch 11: Train Loss: 3.510693, Val Loss: 4.711844, LR: 0.000976
+2026-02-28 20:10:47,799 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:49,581 - PIMA-Net - INFO - Train Epoch: 12 [0/1] Loss: 2.860473
+2026-02-28 20:10:50,476 - PIMA-Net - INFO - Epoch 12: Train Loss: 2.860473, Val Loss: 3.934436, LR: 0.000946
+2026-02-28 20:10:50,828 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:52,501 - PIMA-Net - INFO - Train Epoch: 13 [0/1] Loss: 2.775670
+2026-02-28 20:10:53,220 - PIMA-Net - INFO - Epoch 13: Train Loss: 2.775670, Val Loss: 3.923025, LR: 0.000905
+2026-02-28 20:10:53,657 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:10:55,297 - PIMA-Net - INFO - Train Epoch: 14 [0/1] Loss: 2.890204
+2026-02-28 20:10:56,031 - PIMA-Net - INFO - Epoch 14: Train Loss: 2.890204, Val Loss: 4.605877, LR: 0.000854
+2026-02-28 20:10:57,609 - PIMA-Net - INFO - Train Epoch: 15 [0/1] Loss: 2.539918
+2026-02-28 20:10:58,280 - PIMA-Net - INFO - Epoch 15: Train Loss: 2.539918, Val Loss: 5.794449, LR: 0.000794
+2026-02-28 20:11:00,090 - PIMA-Net - INFO - Train Epoch: 16 [0/1] Loss: 2.771648
+2026-02-28 20:11:00,736 - PIMA-Net - INFO - Epoch 16: Train Loss: 2.771648, Val Loss: 6.106220, LR: 0.000727
+2026-02-28 20:11:02,449 - PIMA-Net - INFO - Train Epoch: 17 [0/1] Loss: 2.699977
+2026-02-28 20:11:03,114 - PIMA-Net - INFO - Epoch 17: Train Loss: 2.699977, Val Loss: 6.765412, LR: 0.000655
+2026-02-28 20:11:05,391 - PIMA-Net - INFO - Train Epoch: 18 [0/1] Loss: 2.530954
+2026-02-28 20:11:06,083 - PIMA-Net - INFO - Epoch 18: Train Loss: 2.530954, Val Loss: 5.977732, LR: 0.000579
+2026-02-28 20:11:07,561 - PIMA-Net - INFO - Train Epoch: 19 [0/1] Loss: 3.182590
+2026-02-28 20:11:08,282 - PIMA-Net - INFO - Epoch 19: Train Loss: 3.182590, Val Loss: 5.109454, LR: 0.000501
+2026-02-28 20:11:09,952 - PIMA-Net - INFO - Train Epoch: 20 [0/1] Loss: 2.490213
+2026-02-28 20:11:10,719 - PIMA-Net - INFO - Epoch 20: Train Loss: 2.490213, Val Loss: 3.865841, LR: 0.000422
+2026-02-28 20:11:11,104 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:12,850 - PIMA-Net - INFO - Train Epoch: 21 [0/1] Loss: 2.522220
+2026-02-28 20:11:13,543 - PIMA-Net - INFO - Epoch 21: Train Loss: 2.522220, Val Loss: 3.405869, LR: 0.000346
+2026-02-28 20:11:13,943 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:15,740 - PIMA-Net - INFO - Train Epoch: 22 [0/1] Loss: 2.418292
+2026-02-28 20:11:16,488 - PIMA-Net - INFO - Epoch 22: Train Loss: 2.418292, Val Loss: 2.999647, LR: 0.000274
+2026-02-28 20:11:16,918 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:18,735 - PIMA-Net - INFO - Train Epoch: 23 [0/1] Loss: 2.300658
+2026-02-28 20:11:19,370 - PIMA-Net - INFO - Epoch 23: Train Loss: 2.300658, Val Loss: 2.764727, LR: 0.000207
+2026-02-28 20:11:19,741 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:21,685 - PIMA-Net - INFO - Train Epoch: 24 [0/1] Loss: 2.325674
+2026-02-28 20:11:22,509 - PIMA-Net - INFO - Epoch 24: Train Loss: 2.325674, Val Loss: 2.669199, LR: 0.000147
+2026-02-28 20:11:22,877 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:24,500 - PIMA-Net - INFO - Train Epoch: 25 [0/1] Loss: 2.396031
+2026-02-28 20:11:25,229 - PIMA-Net - INFO - Epoch 25: Train Loss: 2.396031, Val Loss: 2.569841, LR: 0.000096
+2026-02-28 20:11:25,669 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:27,579 - PIMA-Net - INFO - Train Epoch: 26 [0/1] Loss: 2.263172
+2026-02-28 20:11:30,008 - PIMA-Net - INFO - Epoch 26: Train Loss: 2.263172, Val Loss: 2.578831, LR: 0.000055
+2026-02-28 20:11:31,498 - PIMA-Net - INFO - Train Epoch: 27 [0/1] Loss: 2.639820
+2026-02-28 20:11:32,334 - PIMA-Net - INFO - Epoch 27: Train Loss: 2.639820, Val Loss: 2.507356, LR: 0.000025
+2026-02-28 20:11:32,727 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:34,662 - PIMA-Net - INFO - Train Epoch: 28 [0/1] Loss: 2.266873
+2026-02-28 20:11:35,474 - PIMA-Net - INFO - Epoch 28: Train Loss: 2.266873, Val Loss: 2.449619, LR: 0.000007
+2026-02-28 20:11:35,844 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:37,441 - PIMA-Net - INFO - Train Epoch: 29 [0/1] Loss: 2.504447
+2026-02-28 20:11:38,022 - PIMA-Net - INFO - Epoch 29: Train Loss: 2.504447, Val Loss: 2.433558, LR: 0.001000
+2026-02-28 20:11:38,505 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:40,402 - PIMA-Net - INFO - Train Epoch: 30 [0/1] Loss: 2.463160
+2026-02-28 20:11:41,094 - PIMA-Net - INFO - Epoch 30: Train Loss: 2.463160, Val Loss: 2.486756, LR: 0.000998
+2026-02-28 20:11:41,481 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0030.pth
+2026-02-28 20:11:43,025 - PIMA-Net - INFO - Train Epoch: 31 [0/1] Loss: 2.296680
+2026-02-28 20:11:43,660 - PIMA-Net - INFO - Epoch 31: Train Loss: 2.296680, Val Loss: 2.345132, LR: 0.000994
+2026-02-28 20:11:44,044 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:45,700 - PIMA-Net - INFO - Train Epoch: 32 [0/1] Loss: 2.265115
+2026-02-28 20:11:46,430 - PIMA-Net - INFO - Epoch 32: Train Loss: 2.265115, Val Loss: 2.362847, LR: 0.000986
+2026-02-28 20:11:48,083 - PIMA-Net - INFO - Train Epoch: 33 [0/1] Loss: 2.413416
+2026-02-28 20:11:48,674 - PIMA-Net - INFO - Epoch 33: Train Loss: 2.413416, Val Loss: 2.474084, LR: 0.000976
+2026-02-28 20:11:50,910 - PIMA-Net - INFO - Train Epoch: 34 [0/1] Loss: 2.144147
+2026-02-28 20:11:51,584 - PIMA-Net - INFO - Epoch 34: Train Loss: 2.144147, Val Loss: 2.408760, LR: 0.000962
+2026-02-28 20:11:53,246 - PIMA-Net - INFO - Train Epoch: 35 [0/1] Loss: 2.102113
+2026-02-28 20:11:53,859 - PIMA-Net - INFO - Epoch 35: Train Loss: 2.102113, Val Loss: 2.284688, LR: 0.000946
+2026-02-28 20:11:54,262 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:56,018 - PIMA-Net - INFO - Train Epoch: 36 [0/1] Loss: 2.018793
+2026-02-28 20:11:56,727 - PIMA-Net - INFO - Epoch 36: Train Loss: 2.018793, Val Loss: 2.160959, LR: 0.000926
+2026-02-28 20:11:57,167 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:11:58,859 - PIMA-Net - INFO - Train Epoch: 37 [0/1] Loss: 2.171675
+2026-02-28 20:11:59,557 - PIMA-Net - INFO - Epoch 37: Train Loss: 2.171675, Val Loss: 2.032245, LR: 0.000905
+2026-02-28 20:11:59,989 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:01,612 - PIMA-Net - INFO - Train Epoch: 38 [0/1] Loss: 2.184452
+2026-02-28 20:12:02,253 - PIMA-Net - INFO - Epoch 38: Train Loss: 2.184452, Val Loss: 2.009997, LR: 0.000880
+2026-02-28 20:12:02,670 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:04,389 - PIMA-Net - INFO - Train Epoch: 39 [0/1] Loss: 2.229108
+2026-02-28 20:12:05,386 - PIMA-Net - INFO - Epoch 39: Train Loss: 2.229108, Val Loss: 1.945776, LR: 0.000854
+2026-02-28 20:12:05,718 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:07,286 - PIMA-Net - INFO - Train Epoch: 40 [0/1] Loss: 2.440638
+2026-02-28 20:12:08,020 - PIMA-Net - INFO - Epoch 40: Train Loss: 2.440638, Val Loss: 2.010475, LR: 0.000825
+2026-02-28 20:12:08,384 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0040.pth
+2026-02-28 20:12:10,107 - PIMA-Net - INFO - Train Epoch: 41 [0/1] Loss: 2.187823
+2026-02-28 20:12:10,782 - PIMA-Net - INFO - Epoch 41: Train Loss: 2.187823, Val Loss: 2.153795, LR: 0.000794
+2026-02-28 20:12:12,324 - PIMA-Net - INFO - Train Epoch: 42 [0/1] Loss: 2.131850
+2026-02-28 20:12:12,936 - PIMA-Net - INFO - Epoch 42: Train Loss: 2.131850, Val Loss: 2.087116, LR: 0.000761
+2026-02-28 20:12:14,403 - PIMA-Net - INFO - Train Epoch: 43 [0/1] Loss: 2.099291
+2026-02-28 20:12:15,019 - PIMA-Net - INFO - Epoch 43: Train Loss: 2.099291, Val Loss: 1.964443, LR: 0.000727
+2026-02-28 20:12:16,404 - PIMA-Net - INFO - Train Epoch: 44 [0/1] Loss: 2.245035
+2026-02-28 20:12:17,031 - PIMA-Net - INFO - Epoch 44: Train Loss: 2.245035, Val Loss: 1.945191, LR: 0.000692
+2026-02-28 20:12:17,484 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:19,035 - PIMA-Net - INFO - Train Epoch: 45 [0/1] Loss: 2.160871
+2026-02-28 20:12:19,803 - PIMA-Net - INFO - Epoch 45: Train Loss: 2.160871, Val Loss: 1.867533, LR: 0.000655
+2026-02-28 20:12:20,135 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:21,929 - PIMA-Net - INFO - Train Epoch: 46 [0/1] Loss: 2.099345
+2026-02-28 20:12:22,537 - PIMA-Net - INFO - Epoch 46: Train Loss: 2.099345, Val Loss: 1.877732, LR: 0.000617
+2026-02-28 20:12:23,992 - PIMA-Net - INFO - Train Epoch: 47 [0/1] Loss: 2.144255
+2026-02-28 20:12:24,598 - PIMA-Net - INFO - Epoch 47: Train Loss: 2.144255, Val Loss: 1.888777, LR: 0.000579
+2026-02-28 20:12:26,107 - PIMA-Net - INFO - Train Epoch: 48 [0/1] Loss: 2.045437
+2026-02-28 20:12:26,799 - PIMA-Net - INFO - Epoch 48: Train Loss: 2.045437, Val Loss: 1.875860, LR: 0.000540
+2026-02-28 20:12:28,397 - PIMA-Net - INFO - Train Epoch: 49 [0/1] Loss: 2.070930
+2026-02-28 20:12:29,008 - PIMA-Net - INFO - Epoch 49: Train Loss: 2.070930, Val Loss: 1.923529, LR: 0.000501
+2026-02-28 20:12:30,578 - PIMA-Net - INFO - Train Epoch: 50 [0/1] Loss: 2.167222
+2026-02-28 20:12:31,317 - PIMA-Net - INFO - Epoch 50: Train Loss: 2.167222, Val Loss: 1.964714, LR: 0.000461
+2026-02-28 20:12:31,609 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0050.pth
+2026-02-28 20:12:33,435 - PIMA-Net - INFO - Train Epoch: 51 [0/1] Loss: 2.023432
+2026-02-28 20:12:34,138 - PIMA-Net - INFO - Epoch 51: Train Loss: 2.023432, Val Loss: 1.968863, LR: 0.000422
+2026-02-28 20:12:36,873 - PIMA-Net - INFO - Train Epoch: 52 [0/1] Loss: 2.052651
+2026-02-28 20:12:37,557 - PIMA-Net - INFO - Epoch 52: Train Loss: 2.052651, Val Loss: 1.944506, LR: 0.000384
+2026-02-28 20:12:39,433 - PIMA-Net - INFO - Train Epoch: 53 [0/1] Loss: 2.028644
+2026-02-28 20:12:40,121 - PIMA-Net - INFO - Epoch 53: Train Loss: 2.028644, Val Loss: 1.913717, LR: 0.000346
+2026-02-28 20:12:41,821 - PIMA-Net - INFO - Train Epoch: 54 [0/1] Loss: 2.079155
+2026-02-28 20:12:42,519 - PIMA-Net - INFO - Epoch 54: Train Loss: 2.079155, Val Loss: 1.903836, LR: 0.000309
+2026-02-28 20:12:44,207 - PIMA-Net - INFO - Train Epoch: 55 [0/1] Loss: 1.996557
+2026-02-28 20:12:44,878 - PIMA-Net - INFO - Epoch 55: Train Loss: 1.996557, Val Loss: 1.860860, LR: 0.000274
+2026-02-28 20:12:45,272 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:46,983 - PIMA-Net - INFO - Train Epoch: 56 [0/1] Loss: 2.123911
+2026-02-28 20:12:47,659 - PIMA-Net - INFO - Epoch 56: Train Loss: 2.123911, Val Loss: 1.841240, LR: 0.000240
+2026-02-28 20:12:48,019 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:49,612 - PIMA-Net - INFO - Train Epoch: 57 [0/1] Loss: 2.067871
+2026-02-28 20:12:50,683 - PIMA-Net - INFO - Epoch 57: Train Loss: 2.067871, Val Loss: 1.834101, LR: 0.000207
+2026-02-28 20:12:51,066 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:52,917 - PIMA-Net - INFO - Train Epoch: 58 [0/1] Loss: 2.248762
+2026-02-28 20:12:53,609 - PIMA-Net - INFO - Epoch 58: Train Loss: 2.248762, Val Loss: 1.815866, LR: 0.000176
+2026-02-28 20:12:53,965 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:55,884 - PIMA-Net - INFO - Train Epoch: 59 [0/1] Loss: 2.049907
+2026-02-28 20:12:56,671 - PIMA-Net - INFO - Epoch 59: Train Loss: 2.049907, Val Loss: 1.778407, LR: 0.000147
+2026-02-28 20:12:57,011 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:12:58,959 - PIMA-Net - INFO - Train Epoch: 60 [0/1] Loss: 2.066777
+2026-02-28 20:12:59,681 - PIMA-Net - INFO - Epoch 60: Train Loss: 2.066777, Val Loss: 1.779330, LR: 0.000121
+2026-02-28 20:13:00,029 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0060.pth
+2026-02-28 20:13:01,757 - PIMA-Net - INFO - Train Epoch: 61 [0/1] Loss: 2.027157
+2026-02-28 20:13:02,594 - PIMA-Net - INFO - Epoch 61: Train Loss: 2.027157, Val Loss: 1.767280, LR: 0.000096
+2026-02-28 20:13:02,968 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:04,899 - PIMA-Net - INFO - Train Epoch: 62 [0/1] Loss: 2.024355
+2026-02-28 20:13:06,194 - PIMA-Net - INFO - Epoch 62: Train Loss: 2.024355, Val Loss: 1.749365, LR: 0.000075
+2026-02-28 20:13:06,517 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:08,179 - PIMA-Net - INFO - Train Epoch: 63 [0/1] Loss: 2.044937
+2026-02-28 20:13:08,842 - PIMA-Net - INFO - Epoch 63: Train Loss: 2.044937, Val Loss: 1.740216, LR: 0.000055
+2026-02-28 20:13:09,171 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:10,992 - PIMA-Net - INFO - Train Epoch: 64 [0/1] Loss: 2.009237
+2026-02-28 20:13:11,633 - PIMA-Net - INFO - Epoch 64: Train Loss: 2.009237, Val Loss: 1.732197, LR: 0.000039
+2026-02-28 20:13:11,996 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:13,809 - PIMA-Net - INFO - Train Epoch: 65 [0/1] Loss: 2.062063
+2026-02-28 20:13:14,441 - PIMA-Net - INFO - Epoch 65: Train Loss: 2.062063, Val Loss: 1.726051, LR: 0.000025
+2026-02-28 20:13:14,838 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:16,696 - PIMA-Net - INFO - Train Epoch: 66 [0/1] Loss: 2.013295
+2026-02-28 20:13:17,428 - PIMA-Net - INFO - Epoch 66: Train Loss: 2.013295, Val Loss: 1.705609, LR: 0.000015
+2026-02-28 20:13:17,812 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:19,740 - PIMA-Net - INFO - Train Epoch: 67 [0/1] Loss: 2.058501
+2026-02-28 20:13:20,578 - PIMA-Net - INFO - Epoch 67: Train Loss: 2.058501, Val Loss: 1.705931, LR: 0.000007
+2026-02-28 20:13:22,459 - PIMA-Net - INFO - Train Epoch: 68 [0/1] Loss: 2.017574
+2026-02-28 20:13:23,194 - PIMA-Net - INFO - Epoch 68: Train Loss: 2.017574, Val Loss: 1.701076, LR: 0.000003
+2026-02-28 20:13:23,561 - PIMA-Net - INFO - Checkpoint saved to checkpoints\best_model.pth
+2026-02-28 20:13:25,172 - PIMA-Net - INFO - Train Epoch: 69 [0/1] Loss: 2.066323
+2026-02-28 20:13:25,809 - PIMA-Net - INFO - Epoch 69: Train Loss: 2.066323, Val Loss: 1.703901, LR: 0.001000
+2026-02-28 20:13:27,337 - PIMA-Net - INFO - Train Epoch: 70 [0/1] Loss: 2.100132
+2026-02-28 20:13:28,056 - PIMA-Net - INFO - Epoch 70: Train Loss: 2.100132, Val Loss: 1.709569, LR: 0.001000
+2026-02-28 20:13:28,408 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0070.pth
+2026-02-28 20:13:30,039 - PIMA-Net - INFO - Train Epoch: 71 [0/1] Loss: 1.977272
+2026-02-28 20:13:30,798 - PIMA-Net - INFO - Epoch 71: Train Loss: 1.977272, Val Loss: 1.798943, LR: 0.000998
+2026-02-28 20:13:32,442 - PIMA-Net - INFO - Train Epoch: 72 [0/1] Loss: 2.008188
+2026-02-28 20:13:33,104 - PIMA-Net - INFO - Epoch 72: Train Loss: 2.008188, Val Loss: 1.996760, LR: 0.000997
+2026-02-28 20:13:34,719 - PIMA-Net - INFO - Train Epoch: 73 [0/1] Loss: 1.975735
+2026-02-28 20:13:36,362 - PIMA-Net - INFO - Epoch 73: Train Loss: 1.975735, Val Loss: 2.146730, LR: 0.000994
+2026-02-28 20:13:37,798 - PIMA-Net - INFO - Train Epoch: 74 [0/1] Loss: 2.236431
+2026-02-28 20:13:38,462 - PIMA-Net - INFO - Epoch 74: Train Loss: 2.236431, Val Loss: 2.262664, LR: 0.000990
+2026-02-28 20:13:40,202 - PIMA-Net - INFO - Train Epoch: 75 [0/1] Loss: 2.087081
+2026-02-28 20:13:40,854 - PIMA-Net - INFO - Epoch 75: Train Loss: 2.087081, Val Loss: 2.409537, LR: 0.000986
+2026-02-28 20:13:42,362 - PIMA-Net - INFO - Train Epoch: 76 [0/1] Loss: 2.015479
+2026-02-28 20:13:42,991 - PIMA-Net - INFO - Epoch 76: Train Loss: 2.015479, Val Loss: 2.555681, LR: 0.000981
+2026-02-28 20:13:44,648 - PIMA-Net - INFO - Train Epoch: 77 [0/1] Loss: 2.054433
+2026-02-28 20:13:45,323 - PIMA-Net - INFO - Epoch 77: Train Loss: 2.054433, Val Loss: 2.695948, LR: 0.000976
+2026-02-28 20:13:46,871 - PIMA-Net - INFO - Train Epoch: 78 [0/1] Loss: 2.002660
+2026-02-28 20:13:47,613 - PIMA-Net - INFO - Epoch 78: Train Loss: 2.002660, Val Loss: 2.532328, LR: 0.000969
+2026-02-28 20:13:49,367 - PIMA-Net - INFO - Train Epoch: 79 [0/1] Loss: 2.004337
+2026-02-28 20:13:50,652 - PIMA-Net - INFO - Epoch 79: Train Loss: 2.004337, Val Loss: 2.499826, LR: 0.000962
+2026-02-28 20:13:52,271 - PIMA-Net - INFO - Train Epoch: 80 [0/1] Loss: 2.001310
+2026-02-28 20:13:53,030 - PIMA-Net - INFO - Epoch 80: Train Loss: 2.001310, Val Loss: 2.547203, LR: 0.000954
+2026-02-28 20:13:53,354 - PIMA-Net - INFO - Checkpoint saved to checkpoints\checkpoint_epoch_0080.pth
+2026-02-28 20:13:55,010 - PIMA-Net - INFO - Train Epoch: 81 [0/1] Loss: 2.057899
+2026-02-28 20:13:55,689 - PIMA-Net - INFO - Epoch 81: Train Loss: 2.057899, Val Loss: 2.696012, LR: 0.000946
+2026-02-28 20:13:57,232 - PIMA-Net - INFO - Train Epoch: 82 [0/1] Loss: 2.012971
+2026-02-28 20:13:57,906 - PIMA-Net - INFO - Epoch 82: Train Loss: 2.012971, Val Loss: 2.795630, LR: 0.000936
+2026-02-28 20:13:59,567 - PIMA-Net - INFO - Train Epoch: 83 [0/1] Loss: 1.993413
+2026-02-28 20:14:00,317 - PIMA-Net - INFO - Epoch 83: Train Loss: 1.993413, Val Loss: 2.786890, LR: 0.000926
+2026-02-28 20:14:02,018 - PIMA-Net - INFO - Train Epoch: 84 [0/1] Loss: 2.156287
+2026-02-28 20:14:02,740 - PIMA-Net - INFO - Epoch 84: Train Loss: 2.156287, Val Loss: 2.798466, LR: 0.000916
+2026-02-28 20:14:04,639 - PIMA-Net - INFO - Train Epoch: 85 [0/1] Loss: 2.021861
+2026-02-28 20:14:05,313 - PIMA-Net - INFO - Epoch 85: Train Loss: 2.021861, Val Loss: 2.874260, LR: 0.000905
+2026-02-28 20:14:07,191 - PIMA-Net - INFO - Train Epoch: 86 [0/1] Loss: 2.033916
+2026-02-28 20:14:07,883 - PIMA-Net - INFO - Epoch 86: Train Loss: 2.033916, Val Loss: 2.823352, LR: 0.000893
+2026-02-28 20:14:09,452 - PIMA-Net - INFO - Train Epoch: 87 [0/1] Loss: 2.101072
+2026-02-28 20:14:10,073 - PIMA-Net - INFO - Epoch 87: Train Loss: 2.101072, Val Loss: 2.676542, LR: 0.000880
+2026-02-28 20:14:11,533 - PIMA-Net - INFO - Train Epoch: 88 [0/1] Loss: 1.975797
+2026-02-28 20:14:12,262 - PIMA-Net - INFO - Epoch 88: Train Loss: 1.975797, Val Loss: 2.678314, LR: 0.000867
+2026-02-28 20:14:12,263 - PIMA-Net - INFO - Early stopping at epoch 88
+2026-02-28 20:14:12,263 - PIMA-Net - INFO - Training completed. Running final evaluation...
+2026-02-28 20:14:13,707 - PIMA-Net - INFO - Test results:
+2026-02-28 20:14:14,009 - PIMA-Net - INFO - Checkpoint saved to checkpoints\final_model.pth
+2026-02-28 20:17:24,934 - PIMA-Net - INFO - Setting up data loaders with MP API...
+2026-02-28 20:17:43,561 - PIMA-Net - INFO - Training samples: 10
+2026-02-28 20:17:43,561 - PIMA-Net - INFO - Validation samples: 5
+2026-02-28 20:17:43,561 - PIMA-Net - INFO - Test samples: 5
+2026-02-28 20:17:43,561 - PIMA-Net - INFO - Setting up PIMA-Net model...
+2026-02-28 20:17:43,749 - PIMA-Net - INFO - Model parameters: 2,911,955
+2026-02-28 20:17:43,750 - PIMA-Net - INFO - Trainable parameters: 2,911,955
+2026-02-28 20:17:43,750 - PIMA-Net - INFO - Setting up optimizer...
+2026-02-28 20:17:48,532 - PIMA-Net - INFO - Setting up loss functions...
+2026-02-28 20:17:49,961 - PIMA-Net - INFO - Train Epoch: 0 [0/5] Loss: 6.207217

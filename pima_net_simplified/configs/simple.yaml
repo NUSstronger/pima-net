@@ -1,0 +1,89 @@
+# 简化版PIMA-Net配置
+# 精简配置项，减少冗余
+
+model:
+  name: "PIMA-Net-Simple"
+  modal_dims:
+    hrtem: 1      # HRTEM图像通道数
+    saed: 1       # SAED图像通道数
+    crystal_graph: 92  # 晶体图节点特征维度
+  hidden_dim: 512      # 隐藏层维度
+  num_properties: 2    # 预测属性数量
+  uncertainty: true    # 是否使用不确定性估计
+  physics_constraints: true  # 是否使用物理约束
+  dropout: 0.1         # Dropout率
+
+training:
+  batch_size: 32       # 批次大小
+  epochs: 100          # 训练轮数
+  learning_rate: 1e-3  # 学习率
+  weight_decay: 1e-4   # 权重衰减
+  gradient_clip: 1.0   # 梯度裁剪
+
+  # 学习率调度器
+  scheduler:
+    name: "cosine"     # cosine或reduce_on_plateau
+    min_lr: 1e-6       # 最小学习率
+
+  # 损失权重
+  loss_weights:
+    physics: 0.1       # 物理约束损失权重
+    uncertainty: 0.05  # 不确定性损失权重
+    conservation: 0.01 # 守恒定律损失权重
+
+  # 早停
+  early_stopping:
+    patience: 20       # 早停耐心值
+    min_delta: 1e-4    # 最小改进
+
+  # 检查点
+  checkpoint:
+    save_frequency: 10 # 保存频率
+    keep_best: 3       # 保留的最佳模型数
+
+data:
+  # 预处理
+  preprocessing:
+    image_size: 128    # 图像尺寸
+    normalize: true    # 是否标准化
+
+  # 数据集划分
+  split:
+    train: 0.7         # 训练集比例
+    val: 0.15          # 验证集比例
+    test: 0.15         # 测试集比例
+
+# 模态配置
+modalities:
+  hrtem:
+    enabled: true      # 启用HRTEM模态
+    channels: 1        # 通道数
+    resolution: 128    # 分辨率
+
+  saed:
+    enabled: true      # 启用SAED模态
+    channels: 1        # 通道数
+    resolution: 128    # 分辨率
+
+  crystal_graph:
+    enabled: true      # 启用晶体图模态
+    node_features: 92  # 节点特征数
+    edge_features: 3   # 边特征数
+
+# 硬件配置
+hardware:
+  device: "cuda"       # 设备：cuda, cpu, mps
+  num_workers: 4       # 数据加载工作线程数
+  pin_memory: true     # 是否使用固定内存
+  distributed:
+    enabled: false     # 是否启用分布式训练
+
+# 实验配置
+experiment:
+  checkpoint_dir: "checkpoints"  # 检查点目录
+  seed: 42                       # 随机种子
+
+# 日志配置
+logging:
+  tensorboard:
+    log_dir: "logs"    # TensorBoard日志目录
